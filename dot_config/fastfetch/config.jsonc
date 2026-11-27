@@ -1,0 +1,65 @@
+{
+    "$schema": "https://github.com",
+    "logo": {
+        "type": "small",
+        "color": {
+            "1": "#89B4FA",
+            "2": "#CBA6F7"
+        },
+        "padding": {
+            "top": 1,
+            "left": 1,
+            "right": 2
+        }
+    },
+    "display": {
+        "separator": "  ",
+        "color": {
+            "keys": "#CBA6F7",
+            "title": "#89B4FA"
+        }
+    },
+    "modules": [
+        {
+            "type": "title",
+            "format": "{#1}{user-name}{#0}@{#2}{host-name}"
+        },
+        {
+            "type": "os",
+            "key": " OS",
+            "keyColor": "#89B4FA"
+        },
+        {
+            "type": "cpu",
+            "key": " CPU",
+            "keyColor": "#CBA6F7",
+            "format": "{name}"
+        },
+        {
+            "type": "gpu",
+            "key": "   GPU",
+            "keyColor": "#F5C2E7",
+            "format": "{name}"
+        },
+        {
+            "type": "memory",
+            "key": " RAM",
+            "keyColor": "#A6E3A1"
+        },
+        {
+            "type": "uptime",
+            "key": "   Up ",
+            "keyColor": "#F9E2AF"
+        },
+        {
+            "type": "shell",
+            "key": " Sh ",
+            "keyColor": "#94E2D5"
+        },
+        "break",
+        {
+            "type": "colors",
+            "symbol": "circle"
+        }
+    ]
+}

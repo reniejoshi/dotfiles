@@ -1,0 +1,59 @@
+{
+    "workbench.startupEditor": "none",
+    "liveServer.settings.donotShowInfoMsg": true,
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "workbench.editor.empty.hint": "hidden",
+    "debug.disassemblyView.showSourceCode": false,
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "git.blame.editorDecoration.enabled": true,
+    "chat.mcp.gallery.enabled": true,
+    "chat.viewSessions.orientation": "stacked",
+    "terminal.integrated.allowedLinkSchemes": [
+        "file",
+        "http",
+        "https",
+        "mailto",
+        "vscode",
+        "vscode-insiders",
+        "docker-desktop"
+    ],
+    "diffEditor.ignoreTrimWhitespace": false,
+    "json.schemaDownload.trustedDomains": {
+        "https://docs.renovatebot.com/renovate-schema.json": true
+    },
+    "terminal.integrated.fontFamily": "'FiraCode Nerd Font', 'CaskaydiaCove Nerd Font', monospace",
+    "terminal.integrated.shellIntegration.decorationsEnabled": "never",
+    "terminal.integrated.cursorStyle": "underline",
+    "editor.stickyScroll.enabled": true,
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.smoothScrolling": true,
+    "explorer.compactFolders": false,
+    "workbench.editor.highlightModifiedTabs": true,
+    "workbench.editor.limit.enabled": true,
+    "workbench.editor.limit.value": 8,
+    "files.autoSave": "onFocusChange",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "explicit"
+    },
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": false,
+    "terminal.integrated.smoothScrolling": true,
+    "terminal.integrated.copyOnSelection": true,
+    "workbench.iconTheme": "catppuccin-mocha",
+    "editor.minimap.renderCharacters": false,
+    "editor.minimap.autohide": "mouseover",
+    "editor.minimap.enabled": false,
+    "workbench.activityBar.location": "top",
+    "workbench.colorCustomizations": {
+        "statusBar.background": "#11111B",
+        "statusBar.foreground": "#CDD6F4",
+        "statusBar.debuggingBackground": "#FAB387",
+        "statusBar.debuggingForeground": "#11111B",
+        "editorCursor.foreground": "#CBA6F7",
+        "editor.selectionBackground": "#45475A88"
+    },
+    "dart.flutterSdkPath": "/home/reniej/develop/flutter",
+    "git.openRepositoryInParentFolders": "always"
+}
