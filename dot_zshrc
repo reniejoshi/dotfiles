@@ -16,3 +16,18 @@ eval "$(starship init zsh)"
 export PATH="$PATH:/home/reniej/.local/bin"
 source "$HOME/emsdk/emsdk_env.sh" > /dev/null 2>&1
 export CARGO_TARGET_DIR="$HOME/.cargo-target"
+
+alias battery='echo "$(</sys/class/power_supply/BAT0/capacity)%"'
+export EDITOR="nano"
+
+alias zshrc='nano ~/.zshrc'
+alias reload='source ~/.zshrc'
+
+alias cb='xsel -b'
+alias cbp='xsel -ob'
+alias cbcmd='fc -ln -1 | tr -d "\n" | xsel -b'
+yank() {
+    eval "$(fc -ln -1)" | xsel -b
+}
+
+echo "Oh hey Renie"
