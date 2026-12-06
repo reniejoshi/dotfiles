@@ -55,5 +55,7 @@
         "editor.selectionBackground": "#45475A88"
     },
     "dart.flutterSdkPath": "/home/reniej/develop/flutter",
-    "git.openRepositoryInParentFolders": "always"
+    "git.openRepositoryInParentFolders": "always",
+    "terminal.integrated.initialHint": false,
+    "terminal.integrated.sendKeybindingsToShell": true
 }
