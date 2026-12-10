@@ -33,4 +33,6 @@ yank() {
 alias windows='cd /run/media/reniej/OS/Users/renie/'
 alias projects='cd /run/media/reniej/OS/Users/renie/Projects/'
 
+bindkey "\e[3~" delete-char
+
 echo "Oh hey Renie"
