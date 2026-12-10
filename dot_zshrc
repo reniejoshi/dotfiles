@@ -30,4 +30,7 @@ yank() {
     eval "$(fc -ln -1)" | xsel -b
 }
 
+alias windows='cd /run/media/reniej/OS/Users/renie/'
+alias projects='cd /run/media/reniej/OS/Users/renie/Projects/'
+
 echo "Oh hey Renie"
