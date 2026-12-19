@@ -32,6 +32,7 @@ yank() {
 
 alias windows='cd /run/media/reniej/OS/Users/renie/'
 alias projects='cd /run/media/reniej/OS/Users/renie/Projects/'
+alias mount_windows='sudo ntfsfix -d /dev/nvme0n1p3'
 
 bindkey "\e[3~" delete-char
 
