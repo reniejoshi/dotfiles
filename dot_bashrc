@@ -1,0 +1,95 @@
+alias frc='/c/Users/Public/wpilib/2026/vscode/Code.exe'
+alias studio="/c/Program\ Files/Android/Android\ Studio/bin/studio64.exe"
+
+# p4v client kitastrophe
+# alias frcdesign='p4d -r /c/Perforce_Server_Root -p 1666'
+# alias frcdesign-renie='p4 -p localhost:1666 -u renie login'
+
+export frc_projects=~/Projects/frc-projects
+export robot_2026=~/Projects/frc-projects/2026-projects/robot-2026
+export dualcam_2026=~/Projects/frc-projects/2027-projects/dualcam-2026
+export turret_2026=~/Projects/frc-projects/2027-projects/turret-offseason-2026
+export jackbot_2026=~/Projects/frc-projects/2027-projects/jackbot-offseason-2026
+export xrp_2026=~/Projects/frc-projects/2026-projects/xrp-2026
+export web_projects=~/Projects/web-dev-projects
+export rust_projects=~/Projects/rust-projects/rust-projects
+export ed=~/Projects/rust-projects/ed
+export ftc_projects=~/Projects/ftc-projects
+export cloned_projects=~/Projects/cloned-projects
+export tf_2027=~/Projects/ftc-projects/technically-functional-2027
+export cpp_bot=~/Projects/frc-projects/2027-projects/cpp-bot-2026
+
+# Git Super-shortcuts
+alias gs="git status"
+alias ga="git add ."
+alias gc="git commit -m"
+alias gp="git push"
+alias gpl="git pull"
+alias gl="git log --oneline --graph --decorate --all"
+alias gr="git restore ."
+alias gd="git diff"
+alias gm="git checkout main && git pull"
+alias gb="git checkout -b"
+alias gac="git add . && git commit -m"
+alias gmom="git fetch origin && git merge origin/main"
+alias gano="git commit --amend --no-edit"
+alias gfo="git fetch origin"
+alias gpf="git push -f"
+alias grv="git remove -v"
+alias gma="git merge --abort"
+alias gra="git rebase --abort"
+
+# Gradle Super-shortcuts
+alias build="./gradlew build"
+alias sim="./gradlew simulateJava"
+alias deploy="./gradlew deploy"
+alias pmd="./gradlew pmdMain"
+alias spotless="./gradlew spotlessApply"
+alias spotbugs="./gradlew spotbugsMain"
+alias refresh="./gradlew build --refresh-dependencies"
+
+alias bashrc="nano ~/.bashrc"
+alias reload="source ~/.bashrc"
+alias lt="eza -lT --level=2 --header --icons --no-user --no-permissions --group-directories-first"
+alias ll="eza -ll --level=1 --header --icons --no-user --no-permissions --group-directories-first"
+alias cat="bat --paging=never"
+
+# opencode
+export PATH=/c/Users/renie/.opencode/bin:$PATH
+
+export P4PORT=localhost:1666
+export P4USER=renie
+export P4CLIENT=renie_laptop_frcdesign
+
+export PYTHONWARNINGS="ignore::RuntimeWarning"
+
+export PATH="$PATH:/c/Users/renie/AppData/Roaming/Python/Python39/Scripts"
+export PATH="/c/Users/renie/AppData/Roaming/Python/Python315/Scripts:$PATH"
+export PATH="/c/Users/renie/AppData/Local/Programs/Python/Python314:/c/Users/renie/AppData/Local/Programs/Python/Python314/Scripts:$PATH"
+export PATH="$HOME/bin:$PATH"
+export PATH="$PATH:/c/Program Files/starship/bin"
+
+oops() {
+    unset -f oops
+    eval "$(thefuck --alias oops)"
+    oops "$@"
+}
+
+y() {
+    local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
+    yazi "$@" --cwd-file="$tmp"
+    IFS= read -r -d '' cwd < "$tmp"
+    [ -n "$cwd" ] && [ "$cwd" != "$PWD" ] && builtin cd -- "$cwd"
+    rm -f -- "$tmp"
+}
+
+if ! declare -F starship_precmd >/dev/null 2>&1; then
+    command -v zoxide >/dev/null 2>&1 && eval "$(zoxide init bash)"
+    command -v starship >/dev/null 2>&1 && eval "$(starship init bash)"
+fi
+
+echo "oh hey Renie"
+
+if [ -f ~/.inshellisense/init/bash/init.sh ]; then
+    source ~/.inshellisense/init/bash/init.sh
+fi
