@@ -1,3 +1,8 @@
+if [ -z "$INSHELLISENSE_STARTED" ] && [ -f ~/.inshellisense/init/bash/init.sh ]; then
+    export INSHELLISENSE_STARTED=1
+    source ~/.inshellisense/init/bash/init.sh
+fi
+
 alias frc='/c/Users/Public/wpilib/2026/vscode/Code.exe'
 alias studio="/c/Program\ Files/Android/Android\ Studio/bin/studio64.exe"
 
@@ -51,6 +56,7 @@ alias refresh="./gradlew build --refresh-dependencies"
 
 alias bashrc="nano ~/.bashrc"
 alias reload="source ~/.bashrc"
+alias aconf="nano ~/AppData/Roaming/alacritty/alacritty.toml"
 alias lt="eza -lT --level=2 --header --icons --no-user --no-permissions --group-directories-first"
 alias ll="eza -ll --level=1 --header --icons --no-user --no-permissions --group-directories-first"
 alias cat="bat --paging=never"
@@ -90,10 +96,6 @@ if ! declare -F starship_precmd >/dev/null 2>&1; then
 fi
 
 echo "oh hey Renie"
-
-if [ -f ~/.inshellisense/init/bash/init.sh ]; then
-    source ~/.inshellisense/init/bash/init.sh
-fi
 
 case "$PROMPT_COMMAND" in
     *"printf '\e[4 q'"*) ;;
