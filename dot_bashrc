@@ -5,6 +5,7 @@ alias studio="/c/Program\ Files/Android/Android\ Studio/bin/studio64.exe"
 # alias frcdesign='p4d -r /c/Perforce_Server_Root -p 1666'
 # alias frcdesign-renie='p4 -p localhost:1666 -u renie login'
 
+# Repo shortcuts
 export frc_projects=~/Projects/frc-projects
 export robot_2026=~/Projects/frc-projects/2026-projects/robot-2026
 export dualcam_2026=~/Projects/frc-projects/2027-projects/dualcam-2026
@@ -35,7 +36,7 @@ alias gmom="git fetch origin && git merge origin/main"
 alias gano="git commit --amend --no-edit"
 alias gfo="git fetch origin"
 alias gpf="git push -f"
-alias grv="git remove -v"
+alias grv="git remote -v"
 alias gma="git merge --abort"
 alias gra="git rebase --abort"
 
@@ -93,3 +94,8 @@ echo "oh hey Renie"
 if [ -f ~/.inshellisense/init/bash/init.sh ]; then
     source ~/.inshellisense/init/bash/init.sh
 fi
+
+case "$PROMPT_COMMAND" in
+    *"printf '\e[4 q'"*) ;;
+    *) PROMPT_COMMAND="${PROMPT_COMMAND:+$PROMPT_COMMAND; }printf '\e[4 q'" ;;
+esac
