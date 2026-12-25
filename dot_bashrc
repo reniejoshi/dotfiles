@@ -60,6 +60,7 @@ alias aconf="nano ~/AppData/Roaming/alacritty/alacritty.toml"
 alias lt="eza -lT --level=2 --header --icons --no-user --no-permissions --group-directories-first"
 alias ll="eza -ll --level=1 --header --icons --no-user --no-permissions --group-directories-first"
 alias cat="bat --paging=never"
+alias espanso="espansod.exe"
 
 # opencode
 export PATH=/c/Users/renie/.opencode/bin:$PATH
