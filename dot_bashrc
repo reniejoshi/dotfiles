@@ -92,8 +92,8 @@ y() {
 }
 
 if ! declare -F starship_precmd >/dev/null 2>&1; then
-    command -v zoxide >/dev/null 2>&1 && eval "$(zoxide init bash)"
-    command -v starship >/dev/null 2>&1 && eval "$(starship init bash)"
+    [ -f ~/.zoxide_init.bash ] && source ~/.zoxide_init.bash
+    [ -f ~/.starship_init.bash ] && source ~/.starship_init.bash
 fi
 
 echo "oh hey Renie"

@@ -1,0 +1,1 @@
+eval -- "$('/c/Program Files/starship/bin/starship.exe' init bash --print-full-init)"
