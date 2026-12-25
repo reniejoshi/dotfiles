@@ -9,11 +9,19 @@ normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
 size = 11.0
 
 [window]
+decorations = "None"
+title = ""
+padding = { x = 12, y = 12 }
+dynamic_title = false
 opacity = 0.95
 blur = true
 
-[cursor]
-style = { shape = "Underline" }
+[selection]
+save_to_clipboard = true
+
+[[mouse.bindings]]
+mouse = "Right"
+action = "Paste"
 
 [colors.primary]
 background = "#1e1e2e"
